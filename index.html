@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K&P Solution - General Contractor & Digital Production</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/icon k&p.ico" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+       
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black bg-opacity-90 backdrop-filter backdrop-blur-sm border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-red-600 font-bold text-2xl">K&P</span>
+                        <span class="text-white font-bold text-2xl">SOLUTION</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#home" class="nav-link text-white px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                    <a href="#services" class="nav-link text-white px-3 py-2 rounded-md text-sm font-medium">Services</a>
+                    <a href="#projects" class="nav-link text-white px-3 py-2 rounded-md text-sm font-medium">Projects</a>
+                    <a href="#dashboard" class="nav-link text-white px-3 py-2 rounded-md text-sm font-medium">Dashboard</a>
+                    <a href="#contact" class="bg-red-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-red-700 transition">Contact Us</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-gray-900">Home</a>
+                <a href="#services" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Services</a>
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Projects</a>
+                <a href="#dashboard" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-700">Dashboard</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-red-600 hover:bg-red-700">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero flex items-center justify-center text-center relative">
+        <div class="container mx-auto px-6 z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white">
+                <span class="text-red-600">BUILDING</span> YOUR VISION
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-white max-w-3xl mx-auto">
+                Comprehensive construction and production solutions from concept to completion
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                    GET A QUOTE
+                </a>
+                <a href="#services" class="bg-transparent hover:bg-white hover:text-black border-2 border-white text-white font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                    OUR SERVICES
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-black px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white">
+                    OUR <span class="text-red-600">EXPERTISE</span>
+                </h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    Comprehensive solutions tailored to your specific needs across multiple industries
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- General Contractor Card -->
+                <div class="service-card bg-gray-900 rounded-lg overflow-hidden shadow-lg transition duration-500 p-6 border-t-4 border-red-600">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-red-600 p-4 rounded-full">
+                            <i class="fas fa-building text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white text-center">General Contractor</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            Commercial & Residential Construction
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            Project Planning & Management
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            Quality Control & Assurance
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            Budget Estimation & Cost Control
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-red-600 mr-2"></i>
+                            Site Supervision
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Event Contractor Card -->
+                <div class="service-card bg-gray-900 rounded-lg overflow-hidden shadow-lg transition duration-500 p-6 border-t-4 border-white">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-white p-4 rounded-full">
+                            <i class="fas fa-calendar-alt text-black text-2xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white text-center">Event Contractor</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-white mr-2"></i>
+                            Event Planning & Execution
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-white mr-2"></i>
+                            Venue Setup & Staging
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-white mr-2"></i>
+                            Technical Equipment Provision
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-white mr-2"></i>
+                            Staffing & Management
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-white mr-2"></i>
+                            Post-Event Analysis
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Digital Production Card -->
+                <div class="service-card bg-gray-900 rounded-lg overflow-hidden shadow-lg transition duration-500 p-6 border-t-4 border-gray-300">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-gray-300 p-4 rounded-full">
+                            <i class="fas fa-laptop-code text-black text-2xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white text-center">Digital Production</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-gray-300 mr-2"></i>
+                            Video Production & Editing
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-gray-300 mr-2"></i>
+                            Virtual Event Production
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-gray-300 mr-2"></i>
+                            Interactive Digital Content
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-gray-300 mr-2"></i>
+                            Live Streaming Solutions
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-gray-300 mr-2"></i>
+                            Multimedia Presentations
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="py-20 bg-gray-900 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white">
+                    FEATURED <span class="text-red-600">PROJECTS</span>
+                </h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    Our portfolio showcases the breadth and quality of our work across all services
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8" id="project-filters">
+                <button class="project-tag bg-red-600 text-white px-4 py-2 rounded-full text-sm font-medium" data-filter="all">All Projects</button>
+                <button class="project-tag bg-gray-800 text-white px-4 py-2 rounded-full text-sm font-medium" data-filter="general">General Contractor</button>
+                <button class="project-tag bg-gray-800 text-white px-4 py-2 rounded-full text-sm font-medium" data-filter="event">Event Contractor</button>
+                <button class="project-tag bg-gray-800 text-white px-4 py-2 rounded-full text-sm font-medium" data-filter="digital">Digital Production</button>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="project-grid">
+                <!-- Project 1 - General Contractor -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="general">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="img/bappeda.jpg" alt="Modern high-rise office building construction site with cranes and workers" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">General Contractor</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">BAPPEDA</h3>
+                        <p class="text-gray-300 text-sm">Commercial high-rise construction project completed ahead of schedule</p>
+                    </div>
+                </div>
+                
+                <!-- Project 2 - General Contractor -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="general">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400" alt="Residential complex project showing multiple houses under construction" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">General Contractor</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">Parkview Residences</h3>
+                        <p class="text-gray-300 text-sm">200-unit luxury residential development with sustainable design</p>
+                    </div>
+                </div>
+                
+                <!-- Project 3 - Event Contractor -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="event">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400" alt="Large concert event with stage lighting and crowd" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-white text-black text-xs font-semibold px-2 py-1 rounded">Event Contractor</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">Metro Music Festival</h3>
+                        <p class="text-gray-300 text-sm">Three-day music festival with 50,000 attendees</p>
+                    </div>
+                </div>
+                
+                <!-- Project 4 - Digital Production -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="digital">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400" alt="Production studio with cameras and lighting setup for a video shoot" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-gray-300 text-black text-xs font-semibold px-2 py-1 rounded">Digital Production</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">Corporate Documentary</h3>
+                        <p class="text-gray-300 text-sm">30-minute brand storytelling documentary for Fortune 500 company</p>
+                    </div>
+                </div>
+                
+                <!-- Project 5 - Event Contractor -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="event">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400" alt="Corporate gala dinner event with elegant table settings and lighting" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-white text-black text-xs font-semibold px-2 py-1 rounded">Event Contractor</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">Global Tech Conference</h3>
+                        <p class="text-gray-300 text-sm">International tech conference with 200 speakers</p>
+                    </div>
+                </div>
+                
+                <!-- Project 6 - Digital Production -->
+                <div class="grid-item project-card bg-gray-800 rounded-lg overflow-hidden shadow-lg" data-category="digital">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://placehold.co/600x400" alt="Virtual reality headset being used to view a 3D architectural visualization" class="w-full h-full object-cover" />
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 p-4">
+                            <span class="bg-gray-300 text-black text-xs font-semibold px-2 py-1 rounded">Digital Production</span>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-xl font-bold mb-2 text-white">VR Product Demo</h3>
+                        <p class="text-gray-300 text-sm">Interactive VR product demonstration for trade show</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="border-2 border-white text-white font-bold py-3 px-8 rounded-full transition duration-300 hover:bg-white hover:text-black">
+                    VIEW FULL PORTFOLIO
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="py-20 bg-black px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white">
+                    PROJECT <span class="text-red-600">DASHBOARD</span>
+                </h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    Interactive tools to explore our capabilities and track your projects
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <!-- Dashboard Card 1 -->
+                <div class="dashboard-card bg-gray-900 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-red-600 p-3 rounded-full mr-4">
+                            <i class="fas fa-hard-hat text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Construction Projects</h3>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-2">37</p>
+                    <p class="text-gray-400 text-sm">Active projects nationwide</p>
+                </div>
+                
+                <!-- Dashboard Card 2 -->
+                <div class="dashboard-card bg-gray-900 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-white p-3 rounded-full mr-4">
+                            <i class="fas fa-users text-black text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Events Managed</h3>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-2">128</p>
+                    <p class="text-gray-400 text-sm">Last 12 months</p>
+                </div>
+                
+                <!-- Dashboard Card 3 -->
+                <div class="dashboard-card bg-gray-900 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-gray-300 p-3 rounded-full mr-4">
+                            <i class="fas fa-video text-black text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Digital Projects</h3>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-2">56</p>
+                    <p class="text-gray-400 text-sm">Completed this year</p>
+                </div>
+                
+                <!-- Dashboard Card 4 -->
+                <div class="dashboard-card bg-gray-900 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-red-600 p-3 rounded-full mr-4">
+                            <i class="fas fa-award text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Industry Awards</h3>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-2">15</p>
+                    <p class="text-gray-400 text-sm">Recognized excellence</p>
+                </div>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Project Timeline -->
+                <div class="bg-gray-900 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-6 text-white flex items-center">
+                        <i class="fas fa-tasks text-red-600 mr-3"></i>
+                        Current Projects Timeline
+                    </h3>
+                    <div class="space-y-6">
+                        <!-- Timeline Item 1 -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-8 h-8 rounded-full bg-red-600 text-white">
+                                    <i class="fas fa-building text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 pt-1">
+                                <h4 class="text-lg font-medium text-white">Downtown Tower</h4>
+                                <p class="text-sm text-gray-400 mb-2">Commercial Construction</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2.5 mb-2">
+                                    <div class="bg-red-600 h-2.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                                <div class="flex justify-between text-xs text-gray-400">
+                                    <span>March 1, 2023</span>
+                                    <span>Estimated: Oct 30, 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Timeline Item 2 -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-8 h-8 rounded-full bg-white text-black">
+                                    <i class="fas fa-calendar-alt text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 pt-1">
+                                <h4 class="text-lg font-medium text-white">Annual Tech Summit</h4>
+                                <p class="text-sm text-gray-400 mb-2">Event Production</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2.5 mb-2">
+                                    <div class="bg-white h-2.5 rounded-full" style="width: 35%"></div>
+                                </div>
+                                <div class="flex justify-between text-xs text-gray-400">
+                                    <span>Sept 1, 2023</span>
+                                    <span>Estimated: Dec 15, 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Timeline Item 3 -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-8 h-8 rounded-full bg-gray-300 text-black">
+                                    <i class="fas fa-video text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="flex-1 pt-1">
+                                <h4 class="text-lg font-medium text-white">Product Launch Video</h4>
+                                <p class="text-sm text-gray-400 mb-2">Digital Production</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2.5 mb-2">
+                                    <div class="bg-gray-300 h-2.5 rounded-full" style="width: 60%"></div>
+                                </div>
+                                <div class="flex justify-between text-xs text-gray-400">
+                                    <span>July 15, 2023</span>
+                                    <span>Estimated: Sept 30, 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Members -->
+                <div class="bg-gray-900 rounded-lg p-6">
+                    <h3 class="text-xl font-bold mb-6 text-white flex items-center">
+                        <i class="fas fa-users text-red-600 mr-3"></i>
+                        Key Team Members
+                    </h3>
+                    <div class="grid gap-4 grid-cols-2">
+                        <!-- Team Member 1 -->
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 h-12 w-12 mr-3">
+                                <img src="https://placehold.co/200" alt="Portrait of James Wilson, Construction Project Manager" class="h-full w-full rounded-full object-cover" />
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-white">Lia Fathona</p>
+                                <p class="text-xs text-gray-400">Administration</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Team Member 2 -->
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 h-12 w-12 mr-3">
+                                <img src="https://placehold.co/200" alt="Portrait of Sarah Chen, Senior Event Coordinator" class="h-full w-full rounded-full object-cover" />
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-white">Sunarto</p>
+                                <p class="text-xs text-gray-400">Senior Architect   </p>
+                            </div>
+                        </div>
+                        
+                        <!-- Team Member 3 -->
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 h-12 w-12 mr-3">
+                                <img src="https://placehold.co/200" alt="Portrait of Michael Rodriguez, Digital Producer" class="h-full w-full rounded-full object-cover" />
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-white">Michael Rodriguez</p>
+                                <p class="text-xs text-gray-400">Digital Producer</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Team Member 4 -->
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0 h-12 w-12 mr-3">
+                                <img src="https://placehold.co/200" alt="Portrait of Lisa Johnson, Senior Architect" class="h-full w-full rounded-full object-cover" />
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-white">Lisa Johnson</p>
+                                <p class="text-xs text-gray-400">Senior Architect</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-4 border-t border-gray-800">
+                        <a href="#" class="text-red-600 hover:text-red-500 text-sm font-medium flex items-center">
+                            View Full Team
+                            <i class="fas fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-900 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white">
+                    CLIENT <span class="text-red-600">TESTIMONIALS</span>
+                </h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    What our clients say about working with us
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0 h-12 w-12 mr-3">
+                            <img src="https://placehold.co/200" alt="Portrait of David Thompson, client from Thompson Developers" class="h-full w-full rounded-full object-cover" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-white">David Thompson</p>
+                            <p class="text-xs text-gray-400">Thompson Developers</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "KNP's general contracting team delivered our office tower project ahead of schedule and under budget. Their attention to detail and proactive management saved us significant costs."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0 h-12 w-12 mr-3">
+                            <img src="https://placehold.co/200" alt="Portrait of Maria Gonzalez, client from TechConnect" class="h-full w-full rounded-full object-cover" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-white">Maria Gonzalez</p>
+                            <p class="text-xs text-gray-400">TechConnect</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "The event production for our annual conference was flawless. KNP handled everything from venue selection to AV equipment, allowing us to focus on content and attendees."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-gray-800 rounded-lg p-6">
+                    <div class="flex items-center mb-4">
+                        <div class="flex-shrink-0 h-12 w-12 mr-3">
+                            <img src="https://placehold.co/200" alt="Portrait of Robert Chen, client from Visionary Media" class="h-full w-full rounded-full object-cover" />
+                        </div>
+                        <div>
+                            <p class="text-sm font-medium text-white">Robert Chen</p>
+                            <p class="text-xs text-gray-400">Visionary Media</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-4">
+                        "Their digital production team exceeded our expectations with the quality of video content delivered. Creative direction, production value, and post-production were all top-notch."
+                    </p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-white">
+                    GET IN <span class="text-red-600">TOUCH</span>
+                </h2>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    Ready to discuss your next project? Contact us today for a consultation
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="bg-gray-900 rounded-lg p-8">
+                    <form id="contact-form">
+                        <div class="mb-6">
+                            <label for="service" class="block text-sm font-medium text-white mb-2">Service Needed</label>
+                            <select id="service" name="service" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none">
+                                <option value="">Select a service</option>
+                                <option value="general">General Contractor</option>
+                                <option value="event">Event Contractor</option>
+                                <option value="digital">Digital Production</option>
+                                <option value="multiple">Multiple Services</option>
+                            </select>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-white mb-2">Your Name</label>
+                                <input type="text" id="name" name="name" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="company" class="block text-sm font-medium text-white mb-2">Company Name</label>
+                                <input type="text" id="company" name="company" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none" placeholder="Your Company Inc.">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-white mb-2">Email Address</label>
+                                <input type="email" id="email" name="email" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none" placeholder="your@email.com">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-white mb-2">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none" placeholder="+1 (555) 123-4567">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-medium text-white mb-2">Project Details</label>
+                            <textarea id="message" name="message" rows="4" class="contact-input bg-gray-800 text-white text-sm rounded-lg block w-full p-3 border border-gray-700 focus:outline-none" placeholder="Tell us about your project needs and timeline..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-start mb-6">
+                            <div class="flex items-center h-5">
+                                <input id="privacy" type="checkbox" class="w-4 h-4 text-red-600 bg-gray-700 border-gray-600" required>
+                            </div>
+                            <label for="privacy" class="ml-2 text-sm font-medium text-gray-300">I agree to the <a href="#" class="text-red-600 hover:underline">privacy policy</a></label>
+                        </div>
+                        <div class="mb-6">
+                    <label class="block text-white font-semibold mb-2">Send via</label>
+                    <div class="flex items-center space-x-3">
+                        <span id="switch-label" class="text-red-500 font-medium">Email</span>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                        <input type="checkbox" value="" id="send-toggle" class="sr-only peer">
+                        <div class="w-11 h-6 bg-red-500 peer-focus:outline-none peer-focus:ring-2 peer-focus:ring-red-500 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-green-500"></div>
+                        </label>
+                        <span class="text-green-500 font-medium hidden" id="wa-label">WhatsApp</span>
+                    </div>
+                    </div>
+
+                        <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-6 rounded-lg transition duration-300">
+                            SEND MESSAGE
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="bg-gray-900 rounded-lg p-8">
+                    <h3 class="text-2xl font-bold mb-8 text-white">CONTACT INFORMATION</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Address -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-10 h-10 rounded-full bg-red-600 text-white">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium text-white mb-1">Office Address</h4>
+                                <p class="text-gray-400">JL. Swadaya 2, Lr. Kalatea No.008, Kec. Talang Kelapa, Kab.Banyuasin</p>
+                                <p class="text-gray-400">Palembang Sumatera Selatan, Indonesia 30967</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-10 h-10 rounded-full bg-white text-black">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium text-white mb-1">Email Us</h4>
+                                <a href="mailto:knpsolutionid@gmail.com" class="text-gray-400 hover:text-red-600 transition">knpsolutionid@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-10 h-10 rounded-full bg-gray-300 text-black">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium text-white mb-1">Call Us</h4>
+                                <a href="tel:+62215551234" class="text-gray-400 hover:text-red-600 transition">+62 28 123123123</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Hours -->
+                        <div class="flex">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="flex items-center justify-center w-10 h-10 rounded-full bg-red-600 text-white">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-medium text-white mb-1">Office Hours</h4>
+                                <p class="text-gray-400">Monday - Saturday: 8:00 AM - 5:00 PM</p>
+                                <p class="text-gray-400">Sunday : Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <h4 class="text-lg font-medium text-white mb-4">Follow Us</h4>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-red-600 transition">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-red-600 transition">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-red-600 transition">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-red-600 transition">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     
+    <footer class="bg-gray-900 text-white pt-12 pb-6 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <span class="text-red-600 font-bold text-2xl">KNP</span>
+                        <span class="text-white font-bold text-2xl">SOLUTION</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Comprehensive construction and digital production solutions for businesses of all sizes.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-red-600 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-red-600 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-red-600 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-red-600 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Services Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-red-600 transition">General Contractor</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-red-600 transition">Event Contractor</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-red-600 transition">Digital Production</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-red-600 transition">Consulting Services</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-red-600 transition">Home</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-red-600 transition">Services</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-red-600 transition">Projects</a></li>
+                        <li><a href="#dashboard" class="text-gray-400 hover:text-red-600 transition">Dashboard</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-red-600 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Newsletter -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4 text-white">Newsletter</h3>
+                    <p class="text-gray-400 mb-4">
+                        Subscribe to our newsletter for the latest updates.
+                    </p>
+                    <form class="flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 text-white px-4 py-2 w-full rounded-l-lg focus:outline-none focus:ring-2 focus:ring-red-600">
+                        <button type="submit" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-r-lg transition">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                    &copy; 2023 KNP Solution ID. All rights reserved.
+                </p>
+                <div class="text-sm text-gray-400">
+                    <a href="#" class="hover:text-red-600 transition">Privacy Policy</a>
+                    <span class="mx-2">•</span>
+                    <a href="#" class="hover:text-red-600 transition">Terms of Service</a>
+                    <span class="mx-2">•</span>
+                    <a href="#" class="hover:text-red-600 transition">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script>
+    // Handle toggle switch
+    const toggle = document.getElementById('send-toggle');
+    const label = document.getElementById('switch-label');
+    const waLabel = document.getElementById('wa-label');
+
+    toggle.addEventListener('change', function () {
+        if (this.checked) {
+            label.classList.add('hidden');
+            waLabel.classList.remove('hidden');
+        } else {
+            label.classList.remove('hidden');
+            waLabel.classList.add('hidden');
+        }
+    });
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function () {
+        const menu = document.getElementById('mobile-menu');
+        menu.classList.toggle('hidden');
+    });
+
+    // Project filtering
+    document.querySelectorAll('#project-filters button').forEach(button => {
+        button.addEventListener('click', function () {
+            document.querySelectorAll('#project-filters button').forEach(btn => {
+                btn.classList.remove('bg-red-600', 'text-white');
+                btn.classList.add('bg-gray-800', 'text-white');
+            });
+
+            this.classList.remove('bg-gray-800');
+            this.classList.add('bg-red-600');
+
+            const filter = this.getAttribute('data-filter');
+            const projects = document.querySelectorAll('#project-grid .project-card');
+
+            projects.forEach(project => {
+                if (filter === 'all' || project.getAttribute('data-category') === filter) {
+                    project.style.display = 'block';
+                } else {
+                    project.style.display = 'none';
+                }
+            });
+        });
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+
+            if (targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            }
+        });
+    });
+
+    
+// Contact form submission
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Get form values
+    const service = document.getElementById('service').value;
+    const name = document.getElementById('name').value;
+    const company = document.getElementById('company').value;
+    const email = document.getElementById('email').value;
+    const phone = document.getElementById('phone').value;
+    const message = document.getElementById('message').value;
+    const sendViaWhatsApp = document.getElementById('send-toggle').checked;
+
+    // Basic validation
+    if (!service || !name || !email || !message) {
+        alert('Please fill in all required fields.');
+        return;
+    }
+
+    // Format pesan
+    const plainTextMessage = `Service Needed: ${service}
+Name: ${name}
+Company: ${company}
+Email: ${email}
+Phone: ${phone}
+Message:
+${message}`;
+    const encodedMessage = encodeURIComponent(plainTextMessage);
+
+    if (sendViaWhatsApp) {
+        const whatsappNumber = '6283176923462'; // Ganti dengan nomor WA tujuan kamu
+        const waLink = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(waLink, '_blank');
+    } else {
+        const emailTo = "knpsolutionid@gmail.com"; // Ganti jika ingin
+        const subject = encodeURIComponent("Penawaran Proyek");
+        const body = encodeURIComponent(plainTextMessage);
+        const mailtoLink = `mailto:${emailTo}?subject=${subject}&body=${body}`;
+        window.open(mailtoLink, '_blank');
+    }
+
+    // Reset form
+    this.reset();
+    document.getElementById('switch-label').classList.remove('hidden');
+    document.getElementById('wa-label').classList.add('hidden');
+});
+
+
+        // Animate elements when scrolled into view
+    function checkScroll() {
+        const elements = document.querySelectorAll('.service-card, .grid-item, .dashboard-card');
+
+        elements.forEach(element => {
+            const elementPosition = element.getBoundingClientRect().top;
+            const windowHeight = window.innerHeight;
+
+            if (elementPosition < windowHeight - 100) {
+                element.style.opacity = '1';
+                element.style.transform = 'translateY(0)';
+            }
+        });
+    }
+
+    // Set initial state
+    document.querySelectorAll('.service-card, .grid-item, .dashboard-card').forEach(element => {
+        element.style.opacity = '0';
+        element.style.transform = 'translateY(20px)';
+        element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    });
+
+    // Check on load and scroll
+    window.addEventListener('load', checkScroll);
+    window.addEventListener('scroll', checkScroll);
+</script>
+
+</body>
+</html>
